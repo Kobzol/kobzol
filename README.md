@@ -1,6 +1,6 @@
 ### Hello there! 👋 
 - 🚀 I'm a [member](https://rust-lang.org/governance/people/Kobzol/) of the Rust Leadership Council and the compiler and infrastructure teams. I spend a lot of time contributing to (usually Rust) open-source projects.
-- ⚡ I'm a researcher at [IT4Innovations](https://www.it4i.cz/en), where I did a [PhD](https://github.com/kobzol/phd) in High-performance computing.
+- ⚡ I did my [PhD](https://github.com/kobzol/phd) in High-performance computing at a supercomputing center [IT4Innovations](https://www.it4i.cz/en).
 - ⭐ I enjoy programming in Rust ![Rust logo](https://www.rust-lang.org/logos/rust-logo-16x16-blk.png), Python 🐍, Kotlin, and TypeScript. Sometimes I also use C, C++, Java, Javascript or PHP.
 - 🏃‍♂️ I have participated in ACM SIGMOD programming contests (🥈[2019](https://github.com/kobzol/sigmod-2019), 🥈[2018](https://github.com/kobzol/sigmod-2018), [2017](https://github.com/kobzol/sigmod-2017), [2016](https://github.com/kobzol/sigmod-2016)).
 - 🤝 I love contributing to various open source projects, such as the [Rust toolchain](https://github.com/rust-lang/rust/pulls/kobzol), [Rust compiler benchmark suite](https://github.com/rust-lang/rustc-perf/pulls/kobzol) or [IntelliJ Rust plugin](https://github.com/intellij-rust/intellij-rust/pulls/kobzol).
@@ -14,7 +14,7 @@
   - [#wg-parallel-rustc](https://www.rust-lang.org/governance/teams/compiler#team-wg-parallel-rustc): parallelizing the Rust compiler
   - [#t-docker](https://www.rust-lang.org/governance/teams/infra#team-docker): helping maintain the Rust Docker images
   - [#t-bors](https://www.rust-lang.org/governance/teams/infra#team-infra-bors): developing the bors merge bot
-  - [#t-community-survey](https://github.com/rust-lang/team/blob/master/teams/community-survey.toml) (co-lead): performing surveys to gain insight into the Rust ecosystem
+  - [#t-survey](https://github.com/rust-lang/team/blob/master/teams/survey.toml) (co-lead): performing surveys to gain insight into the Rust ecosystem
   - [#t-mentorship](https://github.com/rust-lang/team/blob/master/teams/mentorship-programs.toml) (co-lead): leading mentorship programs, such as GSoC
   - [#wg-rustc-dev-guide](https://rust-lang.org/governance/teams/compiler/#team-wg-rustc-dev-guide): improving the Rust Compiler Development Guide
 - 🙊 I sometimes give [talks](https://github.com/Kobzol/talks)...
