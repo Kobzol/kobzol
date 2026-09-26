@@ -19,6 +19,7 @@
   - [#t-mentorship](https://github.com/rust-lang/team/blob/master/teams/mentorship-programs.toml) (co-lead): leading mentorship programs, such as GSoC
   - [#wg-rustc-dev-guide](https://rust-lang.org/governance/teams/compiler/#team-wg-rustc-dev-guide): improving the Rust Compiler Development Guide
 - 🙊 I sometimes give [talks](https://github.com/Kobzol/talks)...
+  - Rewriting bors ([RustWeek 2026](https://www.youtube.com/watch?v=NhTwLwznok8)) 🇺🇸
   - Tips for better (Rust) tests ([MeetUpdate 2026](https://www.youtube.com/watch?v=hq3TzJZ8Nks)) 🇨🇿
   - Writing Python like it's Rust ([EuroPython 2024](https://www.youtube.com/watch?v=OFRLKWacOoA)) 🇺🇸
   - HyperQueue: distributed computations on HPC [e-INFRA conference 2024](https://youtu.be/wIxgKOAM0NE?list=PLvwguJ6ySH1cANA1cRZzJDSS8UH-ef0Xn&t=9692) 🇺🇸
