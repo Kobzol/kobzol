@@ -1,29 +1,14 @@
 ### Hello there! 👋 
-- 🚀 I'm a [member](https://rust-lang.org/governance/people/Kobzol/) of the Rust Leadership Council and the compiler and infrastructure teams. I spend a lot of time contributing to (usually Rust) open-source projects.
+- 🚀 I'm a [member](https://rust-lang.org/governance/people/Kobzol/) of the Rust Leadership Council and the compiler, infrastructure and funding teams. I spend a lot of time contributing to (usually Rust) open-source projects.
 - ⚡ I did my [PhD](https://github.com/kobzol/phd) in High-performance computing at the [IT4Innovations](https://www.it4i.cz/en) supercomputing center.
 - ⭐ I enjoy programming in Rust ![Rust logo](https://www.rust-lang.org/logos/rust-logo-16x16-blk.png), Python 🐍, Kotlin, and TypeScript. Sometimes I also use C, C++, Java, Javascript or PHP.
 - 🏃‍♂️ I have participated in ACM SIGMOD programming contests (🥈[2019](https://github.com/kobzol/sigmod-2019), 🥈[2018](https://github.com/kobzol/sigmod-2018), [2017](https://github.com/kobzol/sigmod-2017), [2016](https://github.com/kobzol/sigmod-2016)).
-- 🤝 I love contributing to various open source projects, such as the [Rust toolchain](https://github.com/rust-lang/rust/pulls/kobzol), [Rust compiler benchmark suite](https://github.com/rust-lang/rustc-perf/pulls/kobzol) or [IntelliJ Rust plugin](https://github.com/intellij-rust/intellij-rust/pulls/kobzol).
-- ![Rust logo](https://www.rust-lang.org/static/logos/rust-logo-16x16-blk.png) I am a proud member of the following Rust teams and working groups:
-  - [Leadership Council](https://rust-lang.org/governance/teams/leadership-council/): making sure that Rust succeeds
-  - [#t-infra](https://www.rust-lang.org/governance/teams/infra): maintaining CI and various other Rust infrastructure in the Infra team
-  - [#t-compiler](https://www.rust-lang.org/governance/teams/compiler): improving the Rust compiler and associated tooling
-  - [#wg-compiler-performance](https://www.rust-lang.org/governance/teams/compiler#team-wg-compiler-performance): improving the performance of the Rust compiler
-  - [#t-funding](https://rust-lang.org/governance/teams/#team-funding): helping finding funding for other Rust maintainers
-  - [#t-bootstrap](https://www.rust-lang.org/governance/teams/infra#team-bootstrap): maintaining the Rust compiler bootstrap system
-  - [#t-triagebot](https://www.rust-lang.org/governance/teams/infra#team-triagebot): maintaining the Rust triage and review bot
-  - [#wg-parallel-rustc](https://www.rust-lang.org/governance/teams/compiler#team-wg-parallel-rustc): parallelizing the Rust compiler
-  - [#t-docker](https://www.rust-lang.org/governance/teams/infra#team-docker): helping maintain the Rust Docker images
-  - [#t-bors](https://www.rust-lang.org/governance/teams/infra#team-infra-bors): developing the bors merge bot
-  - [#t-survey](https://github.com/rust-lang/team/blob/master/teams/survey.toml) (co-lead): performing surveys to gain insight into the Rust ecosystem
-  - [#t-mentorship](https://github.com/rust-lang/team/blob/master/teams/mentorship-programs.toml) (co-lead): leading mentorship programs, such as GSoC
-  - [#wg-rustc-dev-guide](https://rust-lang.org/governance/teams/compiler/#team-wg-rustc-dev-guide): improving the Rust Compiler Development Guide
+- 🤝 I love contributing to various open source projects, such as the [Rust toolchain](https://github.com/rust-lang/rust/pulls/kobzol), [Rust compiler benchmark suite](https://github.com/rust-lang/rustc-perf/pulls/kobzol) or [IntelliJ Rust plugin](https://github.com/intellij-rust/intellij-rust/pulls/kobzol). I am a proud member of several Rust Project [teams](https://rust-lang.org/governance/people/Kobzol/).
 - 🙊 I sometimes give [talks](https://github.com/Kobzol/talks)...
   - Rewriting bors ([RustWeek 2026](https://www.youtube.com/watch?v=NhTwLwznok8)) 🇺🇸
   - Tips for better (Rust) tests ([MeetUpdate 2026](https://www.youtube.com/watch?v=hq3TzJZ8Nks)) 🇨🇿
   - Writing Python like it's Rust ([EuroPython 2024](https://www.youtube.com/watch?v=OFRLKWacOoA)) 🇺🇸
   - HyperQueue: distributed computations on HPC [e-INFRA conference 2024](https://youtu.be/wIxgKOAM0NE?list=PLvwguJ6ySH1cANA1cRZzJDSS8UH-ef0Xn&t=9692) 🇺🇸
-  - Rust governance ([Rust Prague meetup 2024](https://youtu.be/d9_ymbFnzM4?t=1039)) 🇺🇸
   - What can Rust offer you ([TechMeetup 2023](https://www.youtube.com/watch?v=bGVYof8WBSI)) 🇨🇿
   - CPU design microarchitecture implications (Avast C++ Meetup 2019, [Meeting C++ 2019](https://www.youtube.com/watch?v=ICKIMHCw--Y)) 🇺🇸
 - 🎓 ...teach...
@@ -33,17 +18,17 @@
 - 📓 ...or write about programming [stuff](https://kobzol.github.io/)
 
 Apart from that, I work(ed) on various projects:
-- 🔬 **Research**:
-  - [HyperQueue](https://github.com/it4innovations/hyperqueue): user-friendly and scalable job scheduler for HPC clusters
-  - [RSDS](https://github.com/it4innovations/rsds): [Dask](https://github.com/dask/distributed/) server reimplemented in Rust
-  - [Estee](https://github.com/it4innovations/estee): simulator for task-based workflow schedulers
-  - [Snailwatch](https://github.com/it4innovations/snailwatch): continuous performance monitoring service
-- 💻 **Processor microarchitecture effects demonstrations** ([CPU](https://github.com/kobzol/hardware-effects), [GPU](https://github.com/kobzol/hardware-effects-gpu))
 - ![Rust logo](https://www.rust-lang.org/logos/rust-logo-16x16-blk.png) **Rust crates**
   - [cargo-wizard](https://github.com/Kobzol/cargo-wizard) Cargo subcommand for optimizing Cargo project configuration
   - [cargo-pgo](https://github.com/Kobzol/cargo-pgo) Cargo subcommand for optimizing Rust code with PGO and [BOLT](https://github.com/llvm/llvm-project/tree/main/bolt)
   - [cargo-remark](https://github.com/kobzol/cargo-remark) Cargo subcommand for examining LLVM optimization remarks generated by Rust programs
   - [rust-delegate](https://github.com/Kobzol/rust-delegate) Crate for delegating function implementations to struct fields
+- 💻 **Processor microarchitecture effects demonstrations** ([CPU](https://github.com/kobzol/hardware-effects), [GPU](https://github.com/kobzol/hardware-effects-gpu))
+- 🔬 **Research**:
+  - [HyperQueue](https://github.com/it4innovations/hyperqueue): user-friendly and scalable job scheduler for HPC clusters
+  - [RSDS](https://github.com/it4innovations/rsds): [Dask](https://github.com/dask/distributed/) server reimplemented in Rust
+  - [Estee](https://github.com/it4innovations/estee): simulator for task-based workflow schedulers
+  - [Snailwatch](https://github.com/it4innovations/snailwatch): continuous performance monitoring service
 - 🔍 **Debugging and profiling tools**
   - [CUDA memory access visualiser](https://github.com/kobzol/cuda-profile) (Master thesis 🎓)
   - [GUI & stack visualiser for C/C++ debuggers](https://github.com/kobzol/debug-visualizer) (Bachelor thesis 🎓)
